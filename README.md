@@ -31,6 +31,7 @@ The primary objectives of this project are to:
 - Automate repetitive administrative tasks using Windows PowerShell.
 - Perform Active Directory backup and recovery procedures.
 - Troubleshoot authentication, Group Policy, and domain administration issues.
+- ![image alt](https://github.com/Blessingmadika/active-directory-homelab/blob/3782d509a2c2dd54a8f24ac31f6bf712b5a836bb/Screenshot%202026-12-12%20095145.png)
 
 ## 3. Simulated Business Environment
 
