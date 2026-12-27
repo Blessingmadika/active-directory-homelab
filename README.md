@@ -116,6 +116,7 @@ This phase establishes the organizational structure and centralized user managem
 - Create security groups and manage group memberships.
 - Disable and delete user accounts.
 - Understand domain controller authentication considerations.
+- ![image](https://github.com/Blessingmadika/active-directory-homelab/blob/b9c58b2a52f1786bb0e2e0239b12739800c507e4/Screenshot%202026-12-21%20121250.png)
 
 **Practical scenario:**
 
