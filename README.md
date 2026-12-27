@@ -203,6 +203,7 @@ Implement a corporate desktop background, acceptable-use login banner, test soft
 - [ ] Software deployment verification.
 - [ ] Roaming profile configuration.
 - [ ] Automatically mapped network drive.
+-![image](https://github.com/Blessingmadika/active-directory-homelab/blob/5b881e061c5b6648494ca2941b0bf066dcafd819/Screenshot%202026-12-21%20123333.png)
 
 ---
 
