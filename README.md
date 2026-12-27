@@ -63,6 +63,8 @@ The lab is designed around a Windows Server domain environment with domain-joine
 - Windows PowerShell
 - Microsoft Management Console (MMC)
 - DNS and domain authentication services
+- ![Image](https://github.com/Blessingmadika/active-directory-homelab/blob/c828f48177ab463e372df0be7344d5847d778244/Screenshot%202026-12-21%20114436.png)
+- 
 
 **Architecture overview:**
 
