@@ -171,6 +171,7 @@ Test policy inheritance and precedence, then use RSOP and GPResult to verify and
 - [ ] RSOP policy results.
 - [ ] GPResult command output.
 - [ ] Group Policy inheritance testing.
+-![image](https://github.com/Blessingmadika/active-directory-homelab/blob/f85d1099ee94c12f298541952f328a262a0b851a/Screenshot%202026-12-21%20123902.png)
 
 ---
 
